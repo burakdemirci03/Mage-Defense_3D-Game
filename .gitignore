@@ -1,0 +1,9 @@
+# Asset Folder Contents (not included due to licensing)
+Main/fonts/*
+Main/sounds/*
+Main/textures/*
+
+# Empty Asset Folders
+!Main/fonts/.gitkeep
+!Main/sounds/.gitkeep
+!Main/textures/.gitkeep
